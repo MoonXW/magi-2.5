@@ -10,8 +10,6 @@
 [![Native Audio](https://img.shields.io/badge/Audio-Single--Stream%20Synced-059669?style=for-the-badge)](https://imagivideo.app/#controls)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](./LICENSE)
 
-**English** | [简体中文](./README_CN.md)
-
 <br />
 
 <a href="https://imagivideo.app">
